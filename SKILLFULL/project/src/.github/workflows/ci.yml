@@ -1,0 +1,86 @@
+# CI for the gym workout app (TR-11, NFR-23).
+# Assumes this src/ folder is the repository root. Runs the same steps as `npm run ci` locally.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      eas_preview:
+        description: 'Also start an EAS preview build (needs EXPO_TOKEN and store credentials)'
+        type: boolean
+        default: false
+  schedule:
+    # Weekly run so new advisories in unchanged dependencies are noticed (NFR-23).
+    - cron: '0 6 * * 1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test:
+    name: Typecheck, test, audit, web export (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # node:sqlite DatabaseSync works without a flag from Node 22.13; backup() exists from 22.16.
+        # 24 is the active LTS; 26 is what the project is developed on.
+        node: ['24', '26']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: Install (exact lockfile)
+        run: npm ci
+      - name: Typecheck all workspaces
+        run: npm run typecheck
+      - name: Tests (core, backend, app)
+        run: npm test
+      - name: Dependency audit (production deps, fail on high/critical)
+        run: npm run audit:prod
+      - name: Web export of the app
+        run: npm run export:web
+      - name: Upload web build
+        if: matrix.node == '24'
+        uses: actions/upload-artifact@v4
+        with:
+          name: web-build
+          path: app/dist-web
+          retention-days: 7
+
+  # TR-13 placeholder: store builds need an Expo account (EXPO_TOKEN) plus Apple/Google credentials,
+  # which do not exist for this project yet. Runs only when started manually with eas_preview=true.
+  eas-preview:
+    name: EAS preview build (manual)
+    needs: build-test
+    if: github.event_name == 'workflow_dispatch' && inputs.eas_preview
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: npm ci
+        working-directory: .
+      - uses: expo/expo-github-action@v8
+        with:
+          eas-version: latest
+          token: ${{ secrets.EXPO_TOKEN }}
+      # Internal-distribution build for beta testers (TestFlight / Play internal testing come from the
+      # "production" profile + `eas submit` once store accounts exist).
+      - run: eas build --profile preview --platform all --non-interactive --no-wait

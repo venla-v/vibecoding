@@ -1,0 +1,23 @@
+/** Settings / profile screen (FR-33). */
+export default {
+  title: 'Settings',
+  unitsSection: 'Weight units',
+  unitsHint: 'Weights are stored exactly and only converted for display.',
+  unitKg: 'Kilograms (kg)',
+  unitLb: 'Pounds (lb)',
+  unitKgShort: 'kg',
+  unitLbShort: 'lb',
+  themeSection: 'Appearance',
+  themeSystem: 'System',
+  themeLight: 'Light',
+  themeDark: 'Dark',
+  restTimerSection: 'Rest timer',
+  restTimerLabel: 'Default rest time (seconds)',
+  restTimerHint: '0 turns the rest timer off.',
+  restTimerOff: 'Off',
+  restTimerValue: '{seconds} s',
+  accountSection: 'Account',
+  accountRow: 'Account and sync',
+  accountRowHint: 'Optional: sign in to back up and sync your data',
+  exampleWeight: 'Example: {value}',
+} as const;

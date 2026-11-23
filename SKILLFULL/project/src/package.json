@@ -1,0 +1,26 @@
+{
+  "name": "gym-workspace",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "core",
+    "backend",
+    "app"
+  ],
+  "scripts": {
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "audit:prod": "npm audit --omit=dev --audit-level=high",
+    "export:web": "npm run export:web -w @gym/app",
+    "ci": "npm run deps:check && npm run typecheck && npm test && npm run audit:prod && npm run export:web",
+    "deps:check": "npm ls --all --silent > /dev/null"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.1"
+    }
+  }
+}

@@ -1,0 +1,37 @@
+:root {
+  --chart-1: #0b57d0;
+  --chart-2: #a14f00;
+  --chart-3: #146c2e;
+  --chart-4: #8e24aa;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --chart-1: #8ab4f8;
+    --chart-2: #f6b26b;
+    --chart-3: #7dd99a;
+    --chart-4: #e1a6f0;
+  }
+}
+
+.chart { margin: 0 0 16px; }
+.chart figcaption { font-weight: 600; margin-bottom: 4px; }
+.chart svg[role='img'] { width: 100%; height: auto; display: block; overflow: visible; }
+.chart-axis text { font-size: 10px; fill: var(--muted); }
+.chart-grid { stroke: var(--border); stroke-width: 0.5; }
+.chart polyline, .chart-legend line { fill: none; stroke-width: 2; stroke: currentColor; }
+.chart-s0 { color: var(--chart-1); fill: var(--chart-1); }
+.chart-s1 { color: var(--chart-2); fill: var(--chart-2); }
+.chart-s2 { color: var(--chart-3); fill: var(--chart-3); }
+.chart-s3 { color: var(--chart-4); fill: var(--chart-4); }
+.chart-bars rect { fill: var(--chart-1); }
+.chart-legend { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 4px 0; padding: 0; font-size: 0.9rem; }
+.chart-legend li { display: flex; align-items: center; gap: 6px; color: var(--text); }
+.chart-legend svg { color: inherit; }
+.chart-legend li.chart-s0 svg { color: var(--chart-1); fill: var(--chart-1); }
+.chart-legend li.chart-s1 svg { color: var(--chart-2); fill: var(--chart-2); }
+.chart-legend li.chart-s2 svg { color: var(--chart-3); fill: var(--chart-3); }
+.chart-legend li.chart-s3 svg { color: var(--chart-4); fill: var(--chart-4); }
+.chart-empty { color: var(--muted); }
+.chart-table table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.9rem; }
+.chart-table caption { text-align: left; color: var(--muted); }
+.chart-table th, .chart-table td { text-align: left; padding: 4px 6px; border-bottom: 1px solid var(--border); }

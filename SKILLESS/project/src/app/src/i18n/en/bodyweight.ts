@@ -1,0 +1,23 @@
+/** Bodyweight log and graph (FR-26). */
+export default {
+  title: 'Bodyweight',
+  formTitle: 'Log bodyweight',
+  editTitle: 'Edit entry',
+  date: 'Date (YYYY-MM-DD)',
+  weight: 'Bodyweight',
+  save: 'Save',
+  update: 'Update entry',
+  cancelEdit: 'Cancel editing',
+  saved: 'Bodyweight saved',
+  invalidDate: 'Enter a valid date as YYYY-MM-DD.',
+  invalidWeight: 'Enter a weight greater than 0.',
+  chartTitle: 'Bodyweight over time',
+  series: 'Bodyweight',
+  listTitle: 'Entries',
+  emptyTitle: 'No entries yet',
+  emptyMessage: 'Log your bodyweight above to see it as a graph.',
+  editEntry: 'Edit entry of {date}',
+  deleteEntry: 'Delete entry of {date}',
+  deleted: 'Entry of {date} deleted',
+  latest: 'Latest: {weight}',
+} as const;

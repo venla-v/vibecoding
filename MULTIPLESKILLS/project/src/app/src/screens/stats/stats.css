@@ -1,0 +1,11 @@
+/* Shared .field, .field-error and .segmented live in styles.css. */
+.stats .field { display: grid; gap: 4px; font-weight: 600; margin: 8px 0; }
+.stats h2 { margin-top: 24px; }
+.stats-empty, .stats-disclaimer { color: var(--muted); }
+.stats-total { font-size: 1.1rem; font-weight: 600; }
+.badge { display: inline-block; padding: 0 8px; border: 2px solid currentColor; border-radius: 999px; font-size: 0.85rem; text-transform: uppercase; }
+.stats-bw-form { display: grid; gap: 8px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); align-items: end; }
+.stats-bw-form input { width: 100%; min-width: 0; }
+.stats-bw-form .field-error, .stats-bw-form button { grid-column: 1 / -1; }
+.stats-bw-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
+.stats-bw-list li { display: flex; justify-content: space-between; align-items: center; gap: 8px; }

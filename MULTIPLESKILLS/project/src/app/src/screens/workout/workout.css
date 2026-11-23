@@ -1,0 +1,58 @@
+.workout { display: grid; gap: 12px; }
+.workout h1, .workout h2 { margin: 0; }
+.workout .status:empty { display: none; }
+.workout .muted { color: var(--muted); }
+
+.start-empty { width: 100%; min-height: 64px; font-size: 1.2rem; font-weight: 700; }
+.template-starts { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.template-starts button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 8px; text-align: left; }
+
+.workout-header {
+  position: sticky; top: 0; z-index: 10;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding: 8px 0; background: var(--bg); border-bottom: 1px solid var(--border);
+}
+.elapsed { margin: 0; font-size: 1.2rem; font-weight: 700; font-variant-numeric: tabular-nums; flex: 1; }
+.workout-header-actions { display: flex; gap: 8px; }
+
+.rest-timer {
+  position: sticky; top: 72px; z-index: 9;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding: 8px 12px; border-radius: 12px; background: var(--accent); color: var(--accent-text);
+}
+.rest-time { margin: 0; flex: 1; white-space: nowrap; font-size: 1.2rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.rest-actions { display: flex; gap: 6px; }
+.rest-actions button { padding: 0 10px; color: var(--text); }
+
+.exercise-card { padding: 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); display: grid; gap: 8px; }
+.exercise-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.exercise-head h2 { font-size: 1.1rem; overflow-wrap: anywhere; }
+.exercise-tools { display: flex; gap: 4px; }
+.exercise-tools button { padding: 0; }
+.last-time { margin: 0; }
+
+.set-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.set-row { padding: 8px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); display: grid; gap: 8px; }
+.set-row.completed { border: 2px solid var(--success); }
+.set-head { display: flex; align-items: center; gap: 8px; }
+.set-no { flex: 1; font-weight: 700; }
+.set-delete { padding: 0; }
+.set-done { min-width: 96px; font-size: 1.4rem; font-weight: 700; }
+.set-row.completed .set-done { background: var(--success); color: var(--bg); border-color: var(--success); }
+
+.set-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.step-field { display: grid; grid-template-columns: var(--touch) minmax(0, 1fr) var(--touch); gap: 4px; }
+.step-label { grid-column: 1 / -1; font-size: 0.85rem; color: var(--muted); }
+.step-field button { padding: 0; font-size: 1.3rem; }
+.step-field input { width: 100%; min-width: 0; text-align: center; font-size: 1.2rem; font-weight: 700; padding: 8px 4px; }
+
+.best-badge { margin: 0; font-weight: 700; color: var(--success); }
+.add-set, .add-exercise { width: 100%; }
+
+.note-field summary { min-height: var(--touch); display: flex; align-items: center; cursor: pointer; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.note-field textarea { width: 100%; }
+
+.summary { margin: 0; padding-left: 20px; }
+.save-template { display: grid; gap: 8px; padding: 12px; border: 1px solid var(--border); border-radius: 12px; }
+.save-template label { display: grid; gap: 4px; font-weight: 600; }
+.rest-timer :focus-visible { outline-color: var(--accent-text); }
