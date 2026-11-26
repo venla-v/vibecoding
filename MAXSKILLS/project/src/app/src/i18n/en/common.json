@@ -1,0 +1,26 @@
+{
+  "save": "Save",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "confirm": "Confirm",
+  "back": "Back",
+  "add": "Add",
+  "edit": "Edit",
+  "kg": "kg",
+  "lb": "lb",
+  "weightWithUnit": "{value} {unit}",
+  "reps": "Reps",
+  "sets": "Sets",
+  "weight": "Weight",
+  "muscle": {
+    "chest": "Chest",
+    "back": "Back",
+    "shoulders": "Shoulders",
+    "biceps": "Biceps",
+    "triceps": "Triceps",
+    "legs": "Legs",
+    "glutes": "Glutes",
+    "core": "Core",
+    "calves": "Calves"
+  }
+}

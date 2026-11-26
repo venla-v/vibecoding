@@ -1,0 +1,50 @@
+{
+  "list": {
+    "title": "History",
+    "empty": "No workouts yet. Finish a workout and it shows up here.",
+    "defaultName": "Workout",
+    "open": "Open workout {name}, {date}",
+    "exercises": "{count} exercise(s)",
+    "sets": "{count} sets"
+  },
+  "duration": "{h} h {m} min",
+  "detail": {
+    "title": "Workout details",
+    "notFound": "This workout no longer exists.",
+    "time": "{start} – {end}",
+    "duration": "Duration: {value}",
+    "note": "Note: {note}",
+    "noteField": "Workout note",
+    "exerciseHistory": "Exercise history: {name}",
+    "done": "done",
+    "notDone": "not done",
+    "set": "Set {n}: {value} ({status})",
+    "edit": "Edit",
+    "editLabel": "Edit workout",
+    "save": "Save",
+    "saveLabel": "Save changes",
+    "cancel": "Cancel",
+    "cancelLabel": "Cancel editing",
+    "delete": "Delete workout",
+    "deleteTitle": "Delete workout?",
+    "deleteMessage": "This workout is removed from your history and statistics.",
+    "invalidReps": "Enter a whole number.",
+    "invalidWeight": "Enter a number, e.g. 62.5.",
+    "set_n": "Set {n}",
+    "repsLabel": "Set {n} reps, {name}",
+    "weightLabel": "Set {n} weight ({unit}), {name}",
+    "weight": "Weight ({unit})",
+    "addSet": "Add set",
+    "addSetLabel": "Add set, {name}",
+    "deleteSetLabel": "Delete set {n}, {name}",
+    "saveError": "Could not save: end time is before start time."
+  },
+  "exercise": {
+    "title": "Exercise history",
+    "best": "All-time best e1RM: {value}",
+    "empty": "No recorded sets for this exercise yet.",
+    "bestSet": "Best set: {value}",
+    "bestE1rm": "Best e1RM: {value}",
+    "sets": "Sets: {value}"
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "app": { "name": "Gym Log", "loading": "Loading…", "errorTitle": "Something went wrong", "errorRetry": "Try again" },
+  "tabs": { "workout": "Workout", "templates": "Templates", "history": "History", "stats": "Stats", "settings": "Settings" }
+}

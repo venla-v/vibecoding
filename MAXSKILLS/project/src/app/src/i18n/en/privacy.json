@@ -1,0 +1,14 @@
+{
+  "lastUpdated": "Last updated: 24 November 2026",
+  "intro": "This policy explains in plain language what Gym Log does with your data. We collect as little as possible.",
+  "sections": [
+    { "title": "What we collect", "body": "Your workouts (exercises, sets, reps, weights, notes), templates, custom exercises, your bodyweight entries and your unit setting. If you create an account, also your email address and a securely hashed password. Training and bodyweight data can be health-related data." },
+    { "title": "Why we use it", "body": "Only to provide the training log and, if you create an account, to back up and sync your data between your devices. Nothing else." },
+    { "title": "Legal basis", "body": "Without an account, your data never leaves your device. For an account, the legal basis is the contract with you (providing backup and sync, GDPR Art. 6(1)(b)). For health-related data, it is your explicit consent, given when you create the account (Art. 9(2)(a)). You can withdraw consent at any time by deleting your account." },
+    { "title": "Where it is stored", "body": "On your device. With an account, also on our servers in the European Union, over encrypted connections. We do not transfer your data outside the EU." },
+    { "title": "How long we keep it", "body": "Until you delete it. Deleting your account removes your account and all your data from our servers immediately. Data on your device stays until you delete it or uninstall the app." },
+    { "title": "What we never do", "body": "No analytics, no ads, no tracking, no third-party SDKs that collect data, and we never sell or share your data." },
+    { "title": "Your rights", "body": "You have the right to access and export your data (Settings › Export data), to correct it (edit any entry in the app), to delete it (Settings › Delete all data on this device, or Account › Delete account), to data portability (CSV export), to withdraw consent (delete your account), and to complain to a data protection supervisory authority." },
+    { "title": "Contact", "body": "Questions or requests: privacy@example.com" }
+  ]
+}

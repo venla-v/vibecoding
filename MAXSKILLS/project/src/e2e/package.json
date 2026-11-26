@@ -1,0 +1,15 @@
+{
+  "name": "@workout/e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "setup:libs": "bash scripts/setup-local-libs.sh",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.6.0"
+  }
+}

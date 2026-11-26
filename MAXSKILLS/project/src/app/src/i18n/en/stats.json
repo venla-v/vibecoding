@@ -1,0 +1,68 @@
+{
+  "range": {
+    "label": "Time range",
+    "week": "Week",
+    "month": "Month",
+    "6months": "6 months",
+    "year": "Year",
+    "all": "All time"
+  },
+  "bucket": { "day": "day", "week": "week", "month": "month" },
+  "chart": {
+    "summary": "{label}: {count} points, latest {latest}, max {max}",
+    "summaryEmpty": "{label}: no data",
+    "noData": "No data in this period.",
+    "showTable": "Show as table",
+    "hideTable": "Hide table"
+  },
+  "home": {
+    "title": "Statistics",
+    "empty": "Finish a workout to see statistics.",
+    "total": "Workouts in this period: {count}",
+    "workoutsPer": "Workouts per {bucket}",
+    "workouts": "Workouts",
+    "duration": "Workout duration (minutes)",
+    "minutes": "Minutes",
+    "volume": "Sets and reps",
+    "allExercises": "All exercises",
+    "filter": "Filter: {name}",
+    "setsPer": "Sets per {bucket}",
+    "repsPer": "Reps per {bucket}",
+    "sets": "Sets",
+    "reps": "Reps",
+    "exercises": "Exercise progress",
+    "progressFor": "Progress: {name}",
+    "bodyweight": "Bodyweight"
+  },
+  "progress": {
+    "title": "Exercise progress",
+    "chart": "Top set and estimated 1RM",
+    "topSet": "Top set",
+    "e1rm": "Estimated 1RM",
+    "empty": "No completed sets for this exercise yet.",
+    "prediction": "Prediction",
+    "predictionChart": "Prediction (based on all your history)",
+    "allHistory": "The prediction always uses your whole history, not only the selected range.",
+    "e1rmEstimate": "Estimated 1RM — estimate",
+    "topSetEstimate": "Top set — estimate",
+    "disclaimer": "Estimate — based on your past results, not training or medical advice.",
+    "projected": "{label} — Projected in 4 / 8 / 12 weeks: {values}",
+    "trend": "{label} — trend: {value} per week",
+    "notEnough": "Log this exercise in at least {sessions} sessions over {days} days or more to see a prediction."
+  },
+  "bodyweight": {
+    "title": "Bodyweight",
+    "chart": "Bodyweight",
+    "date": "Date (YYYY-MM-DD)",
+    "weight": "Weight ({unit})",
+    "save": "Save bodyweight",
+    "invalidDate": "Enter a valid date as YYYY-MM-DD.",
+    "invalidWeight": "Enter a weight between {min} and {max} {unit}.",
+    "entries": "Entries",
+    "empty": "No bodyweight entries yet.",
+    "row": "{date}: {weight}",
+    "delete": "Delete bodyweight {date}",
+    "deleteTitle": "Delete entry?",
+    "deleteMessage": "Delete the bodyweight entry for {date}?"
+  }
+}
